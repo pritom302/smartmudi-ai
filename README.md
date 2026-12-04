@@ -23,11 +23,9 @@ A stock, expiry and restock assistant for small grocery (mudi) shops in Banglade
     npm install
     npm run dev
 
-## Deploy on Vercel
-Import the GitHub repository in Vercel. The Vite preset is detected; click Deploy.
 
 ## Planned
 FastAPI backend, MongoDB Atlas, login, ML demand forecasting, Bangla voice entry.
 
 ## Team
-Abu Shahriar Udoy and Shuvo Sarkar (Leading University), Pritam Roy (Shahjalal University of Science and Technology)
+Abu Shahriar Udoy and Shuvo Sarkar (Leading University), Pritom Roy (Shahjalal University of Science and Technology)
